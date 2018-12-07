@@ -58,7 +58,7 @@ The Outlook Folder in the namespace that shall be accessed
 
 (**standard:** Default Folder of the namespace)
 
-## Constructor calls
+### Constructor calls
 
 ```csharp
 public Calendar()
