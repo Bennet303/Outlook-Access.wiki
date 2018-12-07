@@ -8,8 +8,13 @@ By creating a Calender Object, you automatically connect an logon to Outlook. Yo
 
 ### Parameters
 If a parameter is not handed over in the constructor call, it's standard value is used.
-* `string pUsername` - represents the Outlook-Username/Email-adress (**standard:** Missing.Value)
-* `string pPassword` - represents the Outlook password (**standard:** Missing.Value) (**Not recommended to use** and not even needed in most of the cases)
+* ```cs string pUsername```:
+
+ represents the Outlook-Username/Email-adress (**standard:** Missing.Value)
+* `string pPassword`:
+
+ represents the Outlook password (**standard:** Missing.Value) 
+(**Not recommended to use** and not even needed in most of the cases)
 * `bool pShowDialog` - **True** to display the MAPI logon dialog box to allow the user to select a MAPI profile (**standard:** False)
 * `bool pNewSession` - **True** to create a new Outlook session (**standard:** True)
 
