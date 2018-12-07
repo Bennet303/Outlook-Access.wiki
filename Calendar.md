@@ -15,7 +15,7 @@ If a parameter is not handed over in the constructor call, it's standard value i
 
  Represents the Outlook-Username/Email-adress 
 
-(**standard:** Missing.Value)
+(**standard (for pUsername = null):** Missing.Value)
 
 ***
 
@@ -23,7 +23,7 @@ If a parameter is not handed over in the constructor call, it's standard value i
 
  Represents the Outlook password 
 
-(**standard:** Missing.Value) 
+(**standard (for pPassword = null):** Missing.Value) 
 (**Not recommended to use** and not even needed in most of the cases)
 
 ***
@@ -56,7 +56,7 @@ The Outlook namespace that shall be accessed
 
 The Outlook Folder in the namespace that shall be accessed
 
-(**standard:** Default Folder of the namespace)
+(**standard (for pFolderID = null):** Default Folder of the namespace)
 
 ### Constructor calls
 
