@@ -8,27 +8,87 @@ By creating a Calender Object, you automatically connect an logon to Outlook. Yo
 
 ### Parameters
 If a parameter is not handed over in the constructor call, it's standard value is used.
-* ```cs string pUsername```:
 
- represents the Outlook-Username/Email-adress (**standard:** Missing.Value)
-* `string pPassword`:
+***
 
- represents the Outlook password (**standard:** Missing.Value) 
+`string pUsername`
+
+ Represents the Outlook-Username/Email-adress 
+
+(**standard:** Missing.Value)
+
+***
+
+`string pPassword`
+
+ Represents the Outlook password 
+
+(**standard:** Missing.Value) 
 (**Not recommended to use** and not even needed in most of the cases)
-* `bool pShowDialog` - **True** to display the MAPI logon dialog box to allow the user to select a MAPI profile (**standard:** False)
-* `bool pNewSession` - **True** to create a new Outlook session (**standard:** True)
+
+***
+
+`bool pShowDialog`
+
+**True** to display the MAPI logon dialog box to allow the user to select a MAPI profile 
+
+(**standard:** False)
+
+***
+
+`bool pNewSession`
+
+**True** to create a new Outlook session 
+
+(**standard:** True)
+
+***
+
+`string pNamespace`
+
+The Outlook namespace that shall be accessed
+
+(**standard:** "mapi")
+
+***
+
+`string pFolder`
+
+The Outlook Folder in the namespace that shall be accessed
+
+(**standard:** Default Folder of the namespace)
+
+## Constructor calls
+
+```csharp
+public Calendar()
+```
+***
+```csharp
+public Calendar(string pUsername)
+```
+***
+```csharp  
+public Calendar(string pUsername, string pPassword)
+```
+***
+```csharp
+public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession)
+```
+***
+```csharp
+public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession, string pFolderID)
+```
+***
+```csharp
+public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession, string pNamespace, string pFolderID)
+```
 
 
-`public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession, string pNamespace, string pFolderID)`
 
-`public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession, string pFolderID)`
 
-`public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession)`
 
-`public Calendar(string pUsername, string pPassword)`
 
-`public Calendar(string pFolderID)`
 
-`public Calendar()`
 
 
