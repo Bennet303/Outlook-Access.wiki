@@ -90,10 +90,6 @@ public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewS
 
 ### FindAppointmentsBySubject()
 
-### FindAppointmentBySubjects()
-
-### FindAppointmentsByLocation()
-
 ### FindAppointmentsByLocation()
 
 ***
