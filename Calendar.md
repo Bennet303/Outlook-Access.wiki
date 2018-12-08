@@ -84,10 +84,25 @@ public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewS
 public Calendar(string pUsername, string pPassword, bool pShowDialog, bool pNewSession, string pNamespace, string pFolderID)
 ```
 
+## Methods
 
+### FindAppointmentsInRange()
 
+### FindAppointmentsBySubject()
 
+### FindAppointmentBySubjects()
 
+### FindAppointmentsByLocation()
+
+### FindAppointmentsByLocation()
+
+***
+
+### AddAppointment()
+
+### AddRecurringAppointment()
+
+### EditRecurringItem()
 
 
 
